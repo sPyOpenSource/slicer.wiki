@@ -8,7 +8,7 @@ Licence: [GPL](https://nl.wikipedia.org/wiki/GNU_General_Public_License)
 Download and installation
 =========================
 
-You need to have Java installed on your computer to run this software.  You will almost certainly already have this.  To check, open a teminal/command-prompt window and type the command:
+You need to have [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) installed on your computer to run this software.  You will almost certainly already have this.  To check, open a teminal/command-prompt window and type the command:
 
 	$ java
 
