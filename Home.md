@@ -1,8 +1,8 @@
-This the the a Fork of the RepRap Java Host Software, which forms RepRapPro's multi-colour/multi-material slicer code.
+This is the a Fork of the [RepRap Host Software](https://reprap.org/wiki/DriverSoftware), which forms RepRapPro's multi-colour/multi-material slicer code.
 
 This is a beta-release of this software: it is working, but may still contain bugs.
 
-Licence: GPL
+Licence: [GPL](https://nl.wikipedia.org/wiki/GNU_General_Public_License)
 
 
 Download and installation
@@ -80,7 +80,7 @@ These offsets will be in the file prologue.gcode in the directory .reprap.old/Me
 Experiment with the source code
 ===============================
 
-Download a copy of the NetBean Java Development Environment:
+Download a copy of the [NetBeans](https://netbeans.org/) Java Development Environment:
 
 Rename
 
