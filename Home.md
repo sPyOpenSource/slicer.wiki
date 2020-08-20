@@ -25,7 +25,7 @@ If you haven't got Java, download the Java JDK:
 
 If you are running 64-bit Linux you will also have to install the Java 3D JNI library. For example, in the Ubuntu Software Centre, search for and install "libjava3d-jni".
 
-Once you have Java, to install this software download it as a [zip](http://s55969da3.adsl.online.nl/files/slicer.zip) file.  To do that click on the little cloud and down-arrow above and to the left on its Github page:
+Once you have Java, to install this software download it as a zip file [v1.1.5](http://s55969da3.adsl.online.nl/files/slicer.zip).  To do that click on the little cloud and down-arrow above and to the left on its Github page:
 
 	https://github.com/sPyOpenSource/slicer
 
