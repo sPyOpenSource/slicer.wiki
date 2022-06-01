@@ -60,7 +60,7 @@ Upgrades
 
 As described here:
 
-        http://reprap.org/wiki/RepRapPro_Slicer_Variables
+	http://reprap.org/wiki/RepRapPro_Slicer_Variables
 
 when you first run this software it creates a copy in your space of all its configuration files. If you later download upgrades from Github, your configurations will not be overwritten. That way, if you make adjustments, you keep them from one upgrade to the next.
 
@@ -70,7 +70,7 @@ If you decide you want to revert your configuration to the standard one, then re
 
 One thing you may well want to preserve even if you do this is the offsets of the heads in your Tricolor RepRap that you have set - these are unique to your machine. (See here:
 
-      http://reprap.org/wiki/RepRapPro_Multimaterials#Step_5_-_Registration
+	http://reprap.org/wiki/RepRapPro_Multimaterials#Step_5_-_Registration
 
 for how to set the offsets.)
 
