@@ -4,8 +4,8 @@ This is a beta-release of this software: it is working, but may still contain bu
 Licence: [GPL](https://nl.wikipedia.org/wiki/GNU_General_Public_License)
 
 
-Download and installation
-=========================
+Installation
+============
 
 You need to install [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) on your computer to run this software. You will almost certainly already have this. To check, open a teminal/command-prompt window and type the command:
 
@@ -75,8 +75,8 @@ for how to set the offsets.)
 These offsets will be in the file prologue.gcode in the directory .reprap.old/Mendel-0.5mm (or whatever RepRap machine you are using). Compare that file to the version in .reprap/Mendel-0.5mm (they are quite short). Edit the new file to change the G10 lines to set the offsets for your machine.
 
 
-Experiment with the source code
-===============================
+Source Code
+===========
 
 Download a copy of the [NetBeans](https://netbeans.org/) Java Development Environment:
 
