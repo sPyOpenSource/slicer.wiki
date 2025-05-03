@@ -19,7 +19,7 @@ If you get a load of usage instructions, Java is installed.
 
 If you haven't got Java, download the Java JDK:
 
-	http://www.oracle.com/technetwork/java/javase/downloads/index.html
+	https://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 
 If you are running 64-bit Linux you will also have to install the Java 3D JNI library. For example, in the Ubuntu Software Centre, search for and install "libjava3d-jni".
@@ -50,7 +50,7 @@ Upgrades
 
 As described here:
 
-	http://reprap.org/wiki/RepRapPro_Slicer_Variables
+	https://reprap.org/wiki/RepRapPro_Slicer_Variables
 
 when you first run this software it creates a copy in your space of all its configuration files. If you later download upgrades from Github, your configurations will not be overwritten. That way, if you make adjustments, you keep them from one upgrade to the next.
 
@@ -60,7 +60,7 @@ If you decide you want to revert your configuration to the standard one, then re
 
 One thing you may well want to preserve even if you do this is the offsets of the heads in your Tricolor RepRap that you have set - these are unique to your machine. (See here:
 
-	http://reprap.org/wiki/RepRapPro_Multimaterials#Step_5_-_Registration
+	https://reprap.org/wiki/RepRapPro_Multimaterials#Step_5_-_Registration
 
 for how to set the offsets.)
 
@@ -71,7 +71,7 @@ Documentation
 
 For details of how to use this software, see:
 
-	http://reprap.org/wiki/RepRapPro_Slicer
+	https://reprap.org/wiki/RepRapPro_Slicer
 
 Source Code
 ===========
