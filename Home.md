@@ -45,14 +45,6 @@ To run the RepRapPro Slicer Software:
 
 	java -jar Slicer.jar
 
-Documentation
-=============
-
-For details of how to use this software, see:
-
-	http://reprap.org/wiki/RepRapPro_Slicer
-
-
 Upgrades
 ========
 
@@ -74,6 +66,12 @@ for how to set the offsets.)
 
 These offsets will be in the file prologue.gcode in the directory .reprap.old/Mendel-0.5mm (or whatever RepRap machine you are using). Compare that file to the version in .reprap/Mendel-0.5mm (they are quite short). Edit the new file to change the G10 lines to set the offsets for your machine.
 
+Documentation
+=============
+
+For details of how to use this software, see:
+
+	http://reprap.org/wiki/RepRapPro_Slicer
 
 Source Code
 ===========
