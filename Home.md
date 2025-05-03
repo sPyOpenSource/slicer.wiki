@@ -34,16 +34,16 @@ Unzip the download anywhere you like on your computer, say in a directory called
 
 Some versions of Windows have difficulties if there are spaces in any of the folder names in the tree where you put the download. Replace them with the underscore. For example, if you want to download into:
 
-  C:\Some Folder\MySubFolder\My Other Folder
+	C:\Some Folder\MySubFolder\My Other Folder
 
 change the names to:
 
-  C:\Some_Folder\MySubFolder\My_Other_Folder
+	C:\Some_Folder\MySubFolder\My_Other_Folder
 
 
 To run the RepRapPro Slicer Software:
 
-  java -jar Slicer.jar
+	java -jar Slicer.jar
 
 Documentation
 =============
