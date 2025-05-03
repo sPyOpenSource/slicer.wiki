@@ -1,5 +1,4 @@
 This is the a Fork of the [RepRap Host Software](https://reprap.org/wiki/DriverSoftware), which forms RepRapPro's multi-colour/multi-material slicer code.
-
 This is a beta-release of this software: it is working, but may still contain bugs.
 
 Licence: [GPL](https://nl.wikipedia.org/wiki/GNU_General_Public_License)
@@ -8,7 +7,7 @@ Licence: [GPL](https://nl.wikipedia.org/wiki/GNU_General_Public_License)
 Download and installation
 =========================
 
-You need to have [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) installed on your computer to run this software.  You will almost certainly already have this.  To check, open a teminal/command-prompt window and type the command:
+You need to install [Java](https://en.wikipedia.org/wiki/Java_(programming_language)) on your computer to run this software. You will almost certainly already have this. To check, open a teminal/command-prompt window and type the command:
 
 	$ java
 
@@ -42,13 +41,12 @@ change the names to:
   C:\Some_Folder\MySubFolder\My_Other_Folder
 
 
-To run the RepRapPro Slicer Software
-====================================
+To run the RepRapPro Slicer Software:
 
-	java -jar Slicer.jar
+  java -jar Slicer.jar
 
-User Documentation
-==================
+Documentation
+=============
 
 For details of how to use this software, see:
 
