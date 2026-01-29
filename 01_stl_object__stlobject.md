@@ -181,7 +181,7 @@ The `STLObject` is the fundamental wrapper class that allows the slicer to treat
 
 Understanding how objects are loaded and moved is key to processing them for 3D printing. Next, we will look at how we manage the overall settings and preferences for these objects and the printing process itself.
 
-[Next Chapter: Configuration Management](02_configuration_management_.md)
+[Next Chapter: Configuration Management](02_configuration_management)
 
 ---
 
