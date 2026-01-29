@@ -1,10 +1,10 @@
 # Chapter 5: Slicing Orchestrator (Producer)
 
 We have reached the critical juncture of the slicing workflow. In earlier chapters, we prepared all the ingredients:
-*   The geometry of the objects ([STL Object (STLObject)](01_stl_object__stlobject__.md)).
-*   The rules of the machine ([Configuration Management](02_configuration_management_.md)).
-*   The mathematical tools to define layers ([CSG and Boolean Geometry](03_csg_and_boolean_geometry_.md)).
-*   The connection to the physical tools ([Extruder and Material Attributes](04_extruder_and_material_attributes_.md)).
+*   The geometry of the objects ([STL Object (STLObject)](01_stl_object__stlobject)).
+*   The rules of the machine ([Configuration Management](02_configuration_management)).
+*   The mathematical tools to define layers ([CSG and Boolean Geometry](03_csg_and_boolean_geometry)).
+*   The connection to the physical tools ([Extruder and Material Attributes](04_extruder_and_material_attributes)).
 
 Now, who puts it all together? Who decides which layer is processed when, and ensures that the right tool prints the right part at the right time?
 
@@ -215,7 +215,7 @@ The `Producer` is the central control unit that governs the entire slicing proce
 
 With the `Producer` defining *how* the layers are generated, we must now look at the final destination for all these commands: the machine itself.
 
-[Next Chapter: Printer Interface (Printer)](06_printer_interface__printer__.md)
+[Next Chapter: Printer Interface (Printer)](06_printer_interface__printer)
 
 ---
 
