@@ -1,6 +1,6 @@
 # Chapter 3: CSG and Boolean Geometry
 
-In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject__.md), we learned how to load a single piece of geometry. In [Chapter 2: Configuration Management](02_configuration_management_.md), we established the rules for printing it. But what if you want to modify that object? What if you want to cut a perfect hole, combine two separate parts, or automatically generate highly specialized support structures that only exist in the empty space *under* your model?
+In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject), we learned how to load a single piece of geometry. In [Chapter 2: Configuration Management](02_configuration_management_.md), we established the rules for printing it. But what if you want to modify that object? What if you want to cut a perfect hole, combine two separate parts, or automatically generate highly specialized support structures that only exist in the empty space *under* your model?
 
 We need a flexible way to mathematically combine and manipulate shapes without permanently altering the original geometry.
 
@@ -155,7 +155,7 @@ CSG provides the slicer with the mathematical flexibility needed to represent an
 
 Now that we understand how the geometry is defined and mapped to a layer, we must look at how the materials are tracked and managed throughout this process.
 
-[Next Chapter: Extruder and Material Attributes](04_extruder_and_material_attributes_.md)
+[Next Chapter: Extruder and Material Attributes](04_extruder_and_material_attributes)
 
 ---
 
