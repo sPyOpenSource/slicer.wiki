@@ -1,6 +1,6 @@
 # Chapter 6: Printer Interface (Printer)
 
-In the previous chapter, [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md), we focused on the central manager that generates the entire list of printable paths, layer by layer. This producer outputs a detailed plan of "go here, deposit material, heat up to T, stop."
+In the previous chapter, [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer), we focused on the central manager that generates the entire list of printable paths, layer by layer. This producer outputs a detailed plan of "go here, deposit material, heat up to T, stop."
 
 But where does this plan go? Who is the ultimate recipient that takes these instructions and converts them into physical reality (like spinning motors, heating coils, and actual movement)?
 
@@ -202,7 +202,7 @@ The `Printer` interface provides the critical abstraction layer needed to contro
 
 We now understand how the sliced paths are generated and how they are sent to the machine. Next, we will look deeper into the specific rules that govern the geometry and movement on a layer-by-layer basis.
 
-[Next Chapter: Layer Context (LayerRules)](07_layer_context__layerrules__.md)
+[Next Chapter: Layer Context (LayerRules)](07_layer_context__layerrules)
 
 ---
 
