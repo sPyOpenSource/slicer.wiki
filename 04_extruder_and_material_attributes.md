@@ -1,6 +1,6 @@
 # Chapter 4: Extruder and Material Attributes
 
-In [Chapter 3: CSG and Boolean Geometry](03_csg_and_boolean_geometry_.md), we learned how to mathematically define the shape of every layer. Now, we must assign those geometric shapes to the correct physical tool that will deposit the material.
+In [Chapter 3: CSG and Boolean Geometry](03_csg_and_boolean_geometry), we learned how to mathematically define the shape of every layer. Now, we must assign those geometric shapes to the correct physical tool that will deposit the material.
 
 If you have a multi-material printer, how does the software know which toolhead (Tool 1 or Tool 2) should print the red part versus the blue part? Furthermore, how does the slicer control the heat and motor speed for that specific tool?
 
@@ -186,7 +186,7 @@ The `Extruder` interface provides the digital blueprint for the physical toolhea
 
 Now that we know which tool prints which part, the next step is to use these definitions to systematically generate the actual toolpaths for the entire model.
 
-[Next Chapter: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md)
+[Next Chapter: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer)
 
 ---
 
