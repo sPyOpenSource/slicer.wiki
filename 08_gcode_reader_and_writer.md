@@ -1,9 +1,9 @@
 # Chapter 8: GCode Reader and Writer
 
 In the previous chapters, we traveled down the slicing pipeline:
-*   The [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md) planned the print.
-*   The [Printer Interface (Printer)](06_printer_interface__printer__.md) (specifically the `GCodeRepRap` implementation) translated the plan into high-level GCode commands like "Move to X=10, Y=20."
-*   The [Layer Context (LayerRules)](07_layer_context__layerrules__.md) tracked the necessary Z height and sequencing.
+*   The [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer) planned the print.
+*   The [Printer Interface (Printer)](06_printer_interface__printer) (specifically the `GCodeRepRap` implementation) translated the plan into high-level GCode commands like "Move to X=10, Y=20."
+*   The [Layer Context (LayerRules)](07_layer_context__layerrules) tracked the necessary Z height and sequencing.
 
 Now, we reach the final step: physically sending that GCode to the printer's tiny computer and ensuring the command arrives and is executed correctly. This is where the low-level communication handler, the `GCodeReaderAndWriter`, takes over.
 
@@ -213,14 +213,14 @@ The `GCodeReaderAndWriter` is the unsung hero that ensures the complex calculati
 
 With this chapter, we have covered all the major components, from loading the initial geometry to sending the final, buffered command to the physical machine.
 
-[Back to the Introduction](01_stl_object__stlobject__.md)
-[Chapter 1: STL Object (STLObject)](01_stl_object__stlobject__.md)
-[Chapter 2: Configuration Management](02_configuration_management_.md)
-[Chapter 3: CSG and Boolean Geometry](03_csg_and_boolean_geometry_.md)
-[Chapter 4: Extruder and Material Attributes](04_extruder_and_material_attributes_.md)
-[Chapter 5: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md)
-[Chapter 6: Printer Interface (Printer)](06_printer_interface__printer__.md)
-[Chapter 7: Layer Context (LayerRules)](07_layer_context__layerrules__.md)
+[Back to the Introduction](01_stl_object__stlobject)
+[Chapter 1: STL Object (STLObject)](01_stl_object__stlobject)
+[Chapter 2: Configuration Management](02_configuration_management)
+[Chapter 3: CSG and Boolean Geometry](03_csg_and_boolean_geometry)
+[Chapter 4: Extruder and Material Attributes](04_extruder_and_material_attributes)
+[Chapter 5: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer)
+[Chapter 6: Printer Interface (Printer)](06_printer_interface__printer)
+[Chapter 7: Layer Context (LayerRules)](07_layer_context__layerrules)
 
 ---
 
