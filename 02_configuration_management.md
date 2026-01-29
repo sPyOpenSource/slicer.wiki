@@ -1,6 +1,6 @@
 # Chapter 2: Configuration Management
 
-In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject__.md), we learned how the slicer handles the geometric data of the model—the *what* of the print job.
+In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject), we learned how the slicer handles the geometric data of the model—the *what* of the print job.
 
 Now, we need to address the *how*. Before we can calculate the toolpath (the slicing), we must know the capabilities of the physical machine doing the printing. What is the size of the build plate? How hot should the extruder be? What is the maximum speed?
 
@@ -147,11 +147,11 @@ public static String[] allMaterials() throws IOException
 
 ## Conclusion
 
-The `Preferences` class provides the foundation for consistent and reliable slicing. By managing global constants, loading specific machine configurations, and handling user overrides, it ensures that when we process an [STL Object (STLObject)](01_stl_object__stlobject__.md), the resulting toolpath matches the capabilities and requirements of the target 3D printer.
+The `Preferences` class provides the foundation for consistent and reliable slicing. By managing global constants, loading specific machine configurations, and handling user overrides, it ensures that when we process an [STL Object (STLObject)](01_stl_object__stlobject), the resulting toolpath matches the capabilities and requirements of the target 3D printer.
 
 Now that we know what to print (the `STLObject`) and what we are printing it with (the `Preferences`), the next logical step is to combine and modify objects on the build plate.
 
-[Next Chapter: CSG and Boolean Geometry](03_csg_and_boolean_geometry_.md)
+[Next Chapter: CSG and Boolean Geometry](03_csg_and_boolean_geometry)
 
 ---
 
