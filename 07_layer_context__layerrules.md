@@ -1,6 +1,6 @@
 # Chapter 7: Layer Context (LayerRules)
 
-In the last chapter, [Printer Interface (Printer)](06_printer_interface__printer__.md), we established the universal dashboard that sends commands to the physical printer. Before that, the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md) outlined the full plan.
+In the last chapter, [Printer Interface (Printer)](06_printer_interface__printer), we established the universal dashboard that sends commands to the physical printer. Before that, the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer) outlined the full plan.
 
 Now, we need a dedicated manager to track where the print head is in the Z-direction and ensure the rules (like speeds, infill patterns, and line widths) are adjusted perfectly for that specific height.
 
@@ -176,7 +176,7 @@ The `LayerRules` object is the definitive reference for the vertical progression
 
 With the layer structure managed, the final pieces of the puzzle involve the actual reading, writing, and parsing of the machine language itself: GCode.
 
-[Next Chapter: GCode Reader and Writer](08_gcode_reader_and_writer_.md)
+[Next Chapter: GCode Reader and Writer](08_gcode_reader_and_writer)
 
 ---
 
