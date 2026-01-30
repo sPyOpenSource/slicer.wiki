@@ -32,7 +32,7 @@ Think of the `Printer` interface as the dashboard of a car. It has a steering wh
 | **Setup/Control** | `setBedTemperature(T)` | Set the temperature of the build plate. |
 | **Initialization** | `home()` | Move all axes to their zero (home) position. |
 | **Job Management** | `pause()`, `terminate()` | Control the print job lifecycle. |
-| **Status** | `getTotalDistanceMoved()` | Report metrics (used by the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md)). |
+| **Status** | `getTotalDistanceMoved()` | Report metrics (used by the [Slicing Orchestrator (Producer)](05_slicing_orchestrator)). |
 
 For example, the command `home()` simply tells the machine to go home. The specific method used to achieve this (sending "G28 X Y Z" GCode, or physically moving motors) is hidden within the chosen implementation.
 
