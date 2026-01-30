@@ -1,6 +1,6 @@
 # Chapter 7: Layer Context (LayerRules)
 
-In the last chapter, [Printer Interface (Printer)](06_printer_interface__printer), we established the universal dashboard that sends commands to the physical printer. Before that, the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer) outlined the full plan.
+In the last chapter, [Printer Interface (Printer)](06_printer_interface__printer), we established the universal dashboard that sends commands to the physical printer. Before that, the [Slicing Orchestrator (Producer)](05_slicing_orchestrator) outlined the full plan.
 
 Now, we need a dedicated manager to track where the print head is in the Z-direction and ensure the rules (like speeds, infill patterns, and line widths) are adjusted perfectly for that specific height.
 
@@ -55,7 +55,7 @@ In this example, the slicing process starts at the very top layer and works its 
 
 ## Core Concept 2: The Stepping Mechanism
 
-The heart of the layer progression is the `step()` method. The [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md) calls this method once all paths for the current layer have been calculated and sent to the [Printer Interface (Printer)](06_printer_interface__printer__.md).
+The heart of the layer progression is the `step()` method. The [Slicing Orchestrator (Producer)](05_slicing_orchestrator) calls this method once all paths for the current layer have been calculated and sent to the [Printer Interface (Printer)](06_printer_interface).
 
 The `step()` method's only job is to recalculate all four key Z-axis variables (`modelLayer`, `modelZ`, `machineLayer`, `machineZ`) to be ready for the next iteration of the slicing loop.
 
