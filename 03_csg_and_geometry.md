@@ -1,6 +1,6 @@
 # Chapter 3: CSG and Boolean Geometry
 
-In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject), we learned how to load a single piece of geometry. In [Chapter 2: Configuration Management](02_configuration_management_.md), we established the rules for printing it. But what if you want to modify that object? What if you want to cut a perfect hole, combine two separate parts, or automatically generate highly specialized support structures that only exist in the empty space *under* your model?
+In [Chapter 1: STL Object (`STLObject`)](01_stl_object), we learned how to load a single piece of geometry. In [Chapter 2: Configuration Management](02_configuration_management), we established the rules for printing it. But what if you want to modify that object? What if you want to cut a perfect hole, combine two separate parts, or automatically generate highly specialized support structures that only exist in the empty space *under* your model?
 
 We need a flexible way to mathematically combine and manipulate shapes without permanently altering the original geometry.
 
