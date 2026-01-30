@@ -124,7 +124,7 @@ In 3D printing, especially multi-material printing, different extruders require 
 | `Extruder[N]_...` | `Extruder0_MaterialType(name)` | Settings for Extruder 0 |
 | `Extruder[N]_...` | `Extruder1_RetractionSpeed(mm/s)` | Settings for Extruder 1 |
 
-The `Preferences` class includes helper methods to retrieve all settings starting with a certain prefix, which is essential for managing the material information handled by the [Extruder and Material Attributes](04_extruder_and_material_attributes_.md) system.
+The `Preferences` class includes helper methods to retrieve all settings starting with a certain prefix, which is essential for managing the material information handled by the [Extruder and Material Attributes](04_extruder_and_material) system.
 
 ```java
 // Simplified snippet from Preferences.java
@@ -147,7 +147,7 @@ public static String[] allMaterials() throws IOException
 
 ## Conclusion
 
-The `Preferences` class provides the foundation for consistent and reliable slicing. By managing global constants, loading specific machine configurations, and handling user overrides, it ensures that when we process an [STL Object (STLObject)](01_stl_object__stlobject), the resulting toolpath matches the capabilities and requirements of the target 3D printer.
+The `Preferences` class provides the foundation for consistent and reliable slicing. By managing global constants, loading specific machine configurations, and handling user overrides, it ensures that when we process an [STL Object (STLObject)](01_stl_object), the resulting toolpath matches the capabilities and requirements of the target 3D printer.
 
 Now that we know what to print (the `STLObject`) and what we are printing it with (the `Preferences`), the next logical step is to combine and modify objects on the build plate.
 
