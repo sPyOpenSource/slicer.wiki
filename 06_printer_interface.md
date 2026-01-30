@@ -102,10 +102,10 @@ Imagine the slicer needs to tell the printer to move the nozzle to coordinates (
 
 ```mermaid
 sequenceDiagram
-    participant Producer: Slicing Orchestrator
-    participant Printer: Printer Interface
-    participant GCodeRepRap: Physical Machine
-    participant Simulator: Virtual Machine
+    participant Producer as Slicing Orchestrator
+    participant Printer as Printer Interface
+    participant GCodeRepRap as Physical Machine
+    participant Simulator as Virtual Machine
 
     Producer->>Printer: moveTo(X=10, Y=20)
     Note over Printer: Determines implementation type
