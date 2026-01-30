@@ -44,7 +44,7 @@ flowchart TD
 3. [CSG and Boolean Geometry
 ](03_csg_and_geometry)
 4. [Extruder and Material Attributes
-](04_extruder_and_material_attributes)
+](04_extruder_and_material)
 5. [Slicing Orchestrator (Producer)
 ](05_slicing_orchestrator)
 6. [Printer Interface (Printer)
