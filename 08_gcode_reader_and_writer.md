@@ -105,7 +105,7 @@ This sequence ensures every critical command is acknowledged by the machine befo
 
 ```mermaid
 sequenceDiagram
-    participant Slicer: GCodeRepRap (Chapter 6)
+    participant Slicer: GCodeRepRap
     participant GCWriter: GCodeReaderAndWriter (Buffer)
     participant Machine: Printer Firmware
 
