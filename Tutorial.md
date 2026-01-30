@@ -42,11 +42,11 @@ flowchart TD
 2. [Configuration Management
 ](02_configuration_management)
 3. [CSG and Boolean Geometry
-](03_csg_and_boolean_geometry)
+](03_csg_and_geometry)
 4. [Extruder and Material Attributes
 ](04_extruder_and_material_attributes)
 5. [Slicing Orchestrator (Producer)
-](05_slicing_orchestrator__producer)
+](05_slicing_orchestrator)
 6. [Printer Interface (Printer)
 ](06_printer_interface__printer)
 7. [Layer Context (LayerRules)
