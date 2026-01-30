@@ -105,9 +105,9 @@ This sequence ensures every critical command is acknowledged by the machine befo
 
 ```mermaid
 sequenceDiagram
-    participant Slicer: GCodeRepRap
-    participant GCWriter: GCodeReaderAndWriter (Buffer)
-    participant Machine: Printer Firmware
+    participant Slicer as GCodeRepRap
+    participant GCWriter as GCodeReaderAndWriter (Buffer)
+    participant Machine as Printer Firmware
 
     Slicer->>GCWriter: queue(G1 X10 Y20)
     GCWriter->>GCWriter: Add N=100 & Checksum
