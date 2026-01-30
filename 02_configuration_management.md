@@ -1,6 +1,6 @@
 # Chapter 2: Configuration Management
 
-In [Chapter 1: STL Object (`STLObject`)](01_stl_object__stlobject), we learned how the slicer handles the geometric data of the model—the *what* of the print job.
+In [Chapter 1: STL Object (`STLObject`)](01_stl_object), we learned how the slicer handles the geometric data of the model—the *what* of the print job.
 
 Now, we need to address the *how*. Before we can calculate the toolpath (the slicing), we must know the capabilities of the physical machine doing the printing. What is the size of the build plate? How hot should the extruder be? What is the maximum speed?
 
