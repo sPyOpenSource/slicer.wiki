@@ -102,10 +102,10 @@ When the slicer begins processing a part of the model, it performs the following
 
 ```mermaid
 sequenceDiagram
-    participant Slicer: Layer Processor
-    participant Part_A_Attribs: Attributes (material: "ABS")
-    participant Printer: Printer Interface
-    participant Extruder_2: ABS Extruder Instance
+    participant Slicer as Layer Processor
+    participant Part_A_Attribs as Attributes (material: "ABS")
+    participant Printer as Printer Interface
+    participant Extruder_2 as ABS Extruder Instance
 
     Slicer->>Part_A_Attribs: getExtruder()
     Note over Part_A_Attribs: Extruder link is null
