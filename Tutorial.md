@@ -38,7 +38,7 @@ flowchart TD
 ## Chapters
 
 1. [STL Object (STLObject)
-](01_stl_object__stlobject__.md)
+](01_stl_object__stlobject)
 2. [Configuration Management
 ](02_configuration_management)
 3. [CSG and Boolean Geometry
