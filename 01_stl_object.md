@@ -70,9 +70,9 @@ The `loadSingleSTL` method ensures the geometry is centered and ready to be disp
 ```mermaid
 sequenceDiagram
     participant User
-    participant Loader: StlFile Loader
+    participant Loader as StlFile Loader
     participant STLObject
-    participant SceneGraph: JavaFX Group
+    participant SceneGraph as JavaFX Group
 
     User->>STLObject: addSTL(rocket.stl)
     STLObject->>Loader: load("rocket.stl")
