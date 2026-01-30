@@ -3,8 +3,8 @@
 We have reached the critical juncture of the slicing workflow. In earlier chapters, we prepared all the ingredients:
 *   The geometry of the objects ([STL Object (STLObject)](01_stl_object)).
 *   The rules of the machine ([Configuration Management](02_configuration_management)).
-*   The mathematical tools to define layers ([CSG and Boolean Geometry](03_csg_and_boolean_geometry)).
-*   The connection to the physical tools ([Extruder and Material Attributes](04_extruder_and_material_attributes)).
+*   The mathematical tools to define layers ([CSG and Boolean Geometry](03_csg_and_geometry)).
+*   The connection to the physical tools ([Extruder and Material Attributes](04_extruder_and_material)).
 
 Now, who puts it all together? Who decides which layer is processed when, and ensures that the right tool prints the right part at the right time?
 
