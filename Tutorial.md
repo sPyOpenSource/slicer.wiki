@@ -40,19 +40,19 @@ flowchart TD
 1. [STL Object (STLObject)
 ](01_stl_object__stlobject__.md)
 2. [Configuration Management
-](02_configuration_management_.md)
+](02_configuration_management)
 3. [CSG and Boolean Geometry
-](03_csg_and_boolean_geometry_.md)
+](03_csg_and_boolean_geometry)
 4. [Extruder and Material Attributes
-](04_extruder_and_material_attributes_.md)
+](04_extruder_and_material_attributes)
 5. [Slicing Orchestrator (Producer)
-](05_slicing_orchestrator__producer__.md)
+](05_slicing_orchestrator__producer)
 6. [Printer Interface (Printer)
-](06_printer_interface__printer__.md)
+](06_printer_interface__printer)
 7. [Layer Context (LayerRules)
-](07_layer_context__layerrules__.md)
+](07_layer_context__layerrules)
 8. [GCode Reader and Writer
-](08_gcode_reader_and_writer_.md)
+](08_gcode_reader_and_writer)
 
 ---
 
