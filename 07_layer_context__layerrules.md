@@ -151,9 +151,9 @@ Once the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.m
 
 ```mermaid
 sequenceDiagram
-    participant Producer: Orchestrator
-    participant LayerRules: Layer Context (Metadata)
-    participant Printer: GCode Output
+    participant Producer as Orchestrator
+    participant LayerRules as Layer Context (Metadata)
+    participant Printer as GCode Output
 
     Producer->>LayerRules: reverseLayers()
     Note over LayerRules: Sets reversing = true
