@@ -186,7 +186,7 @@ The `Extruder` interface provides the digital blueprint for the physical toolhea
 
 Now that we know which tool prints which part, the next step is to use these definitions to systematically generate the actual toolpaths for the entire model.
 
-[Next Chapter: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer)
+[Next Chapter: Slicing Orchestrator (Producer)](05_slicing_orchestrator)
 
 ---
 
