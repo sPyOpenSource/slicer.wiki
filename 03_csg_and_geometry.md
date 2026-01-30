@@ -103,9 +103,9 @@ When the slicing algorithm asks for a layer, here is the sequence of events invo
 ```mermaid
 sequenceDiagram
     participant Slicer
-    participant CSG3D: 3D Model Definition
-    participant CSG2D: 2D Layer Formula
-    participant BGrid: BooleanGrid (BitSet)
+    participant CSG3D as 3D Model Definition
+    participant CSG2D as 2D Layer Formula
+    participant BGrid as BooleanGrid (BitSet)
 
     Slicer->>CSG3D: Request Geometry at Z_1
     CSG3D->>CSG2D: slice(3D_Recipe, Z_1)
