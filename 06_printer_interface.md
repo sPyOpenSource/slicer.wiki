@@ -96,7 +96,7 @@ The system retrieves the active machine name from the global configuration (`Pre
 
 ## Walkthrough: Consistent Execution
 
-Let's see how the abstraction allows the [Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer__.md) to execute the exact same command, regardless of the target machine.
+Let's see how the abstraction allows the [Slicing Orchestrator (Producer)](05_slicing_orchestrator) to execute the exact same command, regardless of the target machine.
 
 Imagine the slicer needs to tell the printer to move the nozzle to coordinates (X=10, Y=20).
 
