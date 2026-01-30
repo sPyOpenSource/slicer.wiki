@@ -187,10 +187,10 @@ The `Producer` acts as the overall workflow manager, ensuring the necessary step
 ```mermaid
 sequenceDiagram
     participant Main App
-    participant Producer: Slicing Orchestrator
-    participant AllSTLs: Geometry Manager
-    participant LayerRules: Z Height Tracker
-    participant Printer: GCode Execution
+    participant Producer as Slicing Orchestrator
+    participant AllSTLs as Geometry Manager
+    participant LayerRules as Z Height Tracker
+    participant Printer as GCode Execution
 
     Main App->>Producer: start build
     Producer->>LayerRules: Setup start layer Z
