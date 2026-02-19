@@ -155,7 +155,7 @@ CSG provides the slicer with the mathematical flexibility needed to represent an
 
 Now that we understand how the geometry is defined and mapped to a layer, we must look at how the materials are tracked and managed throughout this process.
 
-[Next Chapter: Extruder and Material Attributes](04_extruder_and_material_attributes)
+[Next Chapter: Extruder and Material Attributes](04_extruder_and_material)
 
 ---
 
