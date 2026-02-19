@@ -135,7 +135,7 @@ public void setMaterial(String s)
 }
 ```
 
-Notice how changing the material name resets the link to the [Extruder and Material Attributes](04_extruder_and_material_attributes_.md) (`e = null`) and then triggers a visual update (`parent.restoreAppearance()`) so the user immediately sees the change in color.
+Notice how changing the material name resets the link to the [Extruder and Material Attributes](04_extruder_and_material) (`e = null`) and then triggers a visual update (`parent.restoreAppearance()`) so the user immediately sees the change in color.
 
 ---
 
