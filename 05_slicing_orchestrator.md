@@ -215,7 +215,7 @@ The `Producer` is the central control unit that governs the entire slicing proce
 
 With the `Producer` defining *how* the layers are generated, we must now look at the final destination for all these commands: the machine itself.
 
-[Next Chapter: Printer Interface (Printer)](06_printer_interface__printer)
+[Next Chapter: Printer Interface (Printer)](06_printer_interface)
 
 ---
 
