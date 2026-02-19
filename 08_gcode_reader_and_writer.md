@@ -213,13 +213,13 @@ The `GCodeReaderAndWriter` is the unsung hero that ensures the complex calculati
 
 With this chapter, we have covered all the major components, from loading the initial geometry to sending the final, buffered command to the physical machine.
 
-[Back to the Introduction](01_stl_object__stlobject)
-[Chapter 1: STL Object (STLObject)](01_stl_object__stlobject)
+[Back to the Introduction](01_stl_object)
+[Chapter 1: STL Object (STLObject)](01_stl_object)
 [Chapter 2: Configuration Management](02_configuration_management)
-[Chapter 3: CSG and Boolean Geometry](03_csg_and_boolean_geometry)
-[Chapter 4: Extruder and Material Attributes](04_extruder_and_material_attributes)
+[Chapter 3: CSG and Boolean Geometry](03_csg_and_geometry)
+[Chapter 4: Extruder and Material Attributes](04_extruder_and_material)
 [Chapter 5: Slicing Orchestrator (Producer)](05_slicing_orchestrator__producer)
-[Chapter 6: Printer Interface (Printer)](06_printer_interface__printer)
+[Chapter 6: Printer Interface (Printer)](06_printer_interface)
 [Chapter 7: Layer Context (LayerRules)](07_layer_context__layerrules)
 
 ---
