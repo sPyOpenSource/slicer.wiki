@@ -73,13 +73,8 @@ For details of how to use this software, see:
 
 	https://reprap.org/wiki/RepRapPro_Slicer
 
-Tutorial
-========
-
-The project is a host controller and slicer software for 3D printers. Its main purpose is to transform 3D models (represented as **STL Objects**) into machine-readable instructions by generating layers and paths. The **Slicing Orchestrator** manages this complex conversion, relying on detailed material parameters (*Extruder Attributes*) and configuration settings to ultimately send commands through the **Printer Interface** for physical execution or simulation.
-
-
-## Visual Overview
+Visual Overview
+===============
 
 ```mermaid
 flowchart TD
@@ -110,6 +105,11 @@ flowchart TD
     A0 -- "Implemented via GCode handler" --> A4
     A3 -- "References physical hardware" --> A0
 ```
+
+Tutorial
+========
+
+The project is a host controller and slicer software for 3D printers. Its main purpose is to transform 3D models (represented as **STL Objects**) into machine-readable instructions by generating layers and paths. The **Slicing Orchestrator** manages this complex conversion, relying on detailed material parameters (*Extruder Attributes*) and configuration settings to ultimately send commands through the **Printer Interface** for physical execution or simulation.
 
 ## Chapters
 
