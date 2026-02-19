@@ -151,7 +151,7 @@ The `Preferences` class provides the foundation for consistent and reliable slic
 
 Now that we know what to print (the `STLObject`) and what we are printing it with (the `Preferences`), the next logical step is to combine and modify objects on the build plate.
 
-[Next Chapter: CSG and Boolean Geometry](03_csg_and_boolean_geometry)
+[Next Chapter: CSG and Boolean Geometry](03_csg_and_geometry)
 
 ---
 
