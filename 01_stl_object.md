@@ -102,7 +102,7 @@ Every component within an `STLObject` gets its own `Attributes` block.
 | **Material Name** | `String material` | Defines the specific type of plastic/resin used. |
 | **Parent Object** | `STLObject parent` | Points back to the main container object. |
 | **Appearance** | `Scene app` | Stores the display color/texture. |
-| **Extruder Link** | `Extruder e` | Lazily evaluated link to the physical printing device that handles this material. (See [Extruder and Material Attributes](04_extruder_and_material_attributes_.md)) |
+| **Extruder Link** | `Extruder e` | Lazily evaluated link to the physical printing device that handles this material. (See [Extruder and Material Attributes](04_extruder_and_material)) |
 
 The `STLObject` itself tracks these components internally using a list:
 
