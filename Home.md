@@ -114,7 +114,7 @@ flowchart TD
 ## Chapters
 
 1. [STL Object (STLObject)
-](01_stl_object__stlobject)
+](01_stl_object)
 2. [Configuration Management
 ](02_configuration_management)
 3. [CSG and Boolean Geometry
@@ -124,7 +124,7 @@ flowchart TD
 5. [Slicing Orchestrator (Producer)
 ](05_slicing_orchestrator)
 6. [Printer Interface (Printer)
-](06_printer_interface__printer)
+](06_printer_interface)
 7. [Layer Context (LayerRules)
 ](07_layer_context__layerrules)
 8. [GCode Reader and Writer
